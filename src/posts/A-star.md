@@ -1,6 +1,6 @@
 ---
 title: A-Star Algorithm used in Work
-date: 2026-12.05
+date: 2026-12-05
 tags: [dev, study]
 ---
 
